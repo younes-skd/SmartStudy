@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">SmartStudy</string>
+    <string name="welcome_message">Welcome to SmartStudy</string>
+    <string name="home_title">SmartStudy</string>
+    <string name="chat_with_ai">Chat with AI</string>
+    <string name="generate_quiz">Generate Quiz</string>
+    <string name="view_progress">View Progress</string>
+    <string name="settings">Settings</string>
+    <string name="configure_quiz">Configure Your Quiz</string>
+    <string name="quiz_topic_hint">Quiz Topic (e.g. Photosynthesis)</string>
+    <string name="generate_and_start">Generate and Start</string>
+    <string name="submit_answer">Submit Answer</string>
+    <string name="quiz_completed">Quiz Completed!</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="review_answers">Review Answers</string>
+    <string name="study_progress">Your Study Progress</string>
+    <string name="ai_assistant_name">Study Buddy</string>
+    <string name="subject_android">Android</string>
+    <string name="subject_react">React</string>
+    <string name="subject_java">Java</string>
+    <string name="subject_kotlin">Kotlin</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_ollama_url_hint">Ollama base URL</string>
+    <string name="settings_ollama_helper">Default %1$s. Use http://10.0.2.2:11434/ for emulator, or your LAN IP for a real device.</string>
+    <string name="settings_save">Save</string>
+    <string name="settings_reset">Reset to default</string>
+    <string name="settings_saved">Settings saved</string>
+
+    <string name="review_title">Review</string>
+    <string name="review_your_answer">Your answer: %1$s</string>
+    <string name="review_correct_answer">Correct: %1$s</string>
+    <string name="review_no_answer">(no answer)</string>
+
+    <string name="error_no_questions">No questions were generated. Please try a different topic.</string>
+    <string name="error_generic">Something went wrong: %1$s</string>
+    <string name="empty_progress">No quizzes completed yet. Try one from the home screen!</string>
+    <string name="loading_quiz">Generating quiz…</string>
+
+    <string name="view_map">View on Map</string>
+    <string name="map_title">Quiz Map</string>
+    <string name="map_empty">No quizzes with a location yet.\nGrant location permission and finish a quiz to drop a pin.</string>
+    <string name="map_locate_me">Locate me</string>
+
+    <string name="take_selfie">Take Selfie</string>
+    <string name="retake_selfie">Retake</string>
+    <string name="photo_alt">Your selfie</string>
+    <string name="your_score">Your Score</string>
+    <string name="camera_unavailable">No camera app found.</string>
+    <string name="camera_failed">Could not save the photo.</string>
+
+    <string name="voice_input">Voice input</string>
+    <string name="voice_prompt">Ask Study Buddy…</string>
+    <string name="voice_unavailable">No speech recognizer found on this device.</string>
+    <string name="avatar_content_description">Interactive human Study Buddy avatar</string>
+    <string name="avatar_status_ready">Study Buddy is ready to answer</string>
+    <string name="avatar_status_thinking">Study Buddy is thinking…</string>
+    <string name="avatar_status_speaking">Study Buddy is answering out loud</string>
+    <string name="avatar_status_audio_loading">Preparing voice…</string>
+    <string name="avatar_status_voice_unavailable">Voice output is unavailable on this device</string>
+    <string name="avatar_status_error">Study Buddy could not answer right now</string>
+    <string name="avatar_transcript_placeholder">Your AI tutor will speak here and keep a transcript you can glance at while listening.</string>
+    <string name="avatar_hint_tap">Tap the avatar to replay the last answer. Drag to tilt the head.</string>
+    <string name="avatar_hint_drag">The avatar will answer out loud when the reply is ready.</string>
+    <string name="avatar_hint_wait">Install or enable a system text-to-speech voice to hear spoken answers.</string>
+</resources>

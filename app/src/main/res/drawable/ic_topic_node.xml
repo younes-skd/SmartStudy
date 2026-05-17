@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48"
+    android:tint="?attr/colorControlNormal">
+    <!-- Hexagon (Node.js logo silhouette) -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M24,2L42,12v24L24,46L6,36V12z" />
+    <!-- 'N' inside cutout -->
+    <path
+        android:fillColor="@color/background"
+        android:pathData="M18,18v14h3v-9l6,9h3V18h-3v9l-6,-9z" />
+</vector>

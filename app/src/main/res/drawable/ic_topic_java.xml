@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <!-- Coffee cup body + handle -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M20,3H4v10c0,2.21 1.79,4 4,4h6c2.21,0 4,-1.79 4,-4v-3h2c1.11,0 2,-0.9 2,-2V5C22,3.89 21.11,3 20,3zM20,8h-2V5h2V8zM4,19h16v2H4z" />
+    <!-- Steam wisps -->
+    <path
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="0.8"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"
+        android:pathData="M8,2c0,0 1,0.7 0,1.5S8,5 8,5" />
+    <path
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="0.8"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"
+        android:pathData="M12,2c0,0 1,0.7 0,1.5S12,5 12,5" />
+</vector>
